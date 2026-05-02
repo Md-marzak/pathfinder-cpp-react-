@@ -1,0 +1,12 @@
+{
+  "name": "wasm-pathfinder-cpp",
+  "private": true,
+  "version": "1.0.0",
+  "description": "C++ WebAssembly module for pathfinding",
+  "scripts": {
+    "build:wasm": "build.bat"
+  },
+  "keywords": ["wasm", "webassembly", "c++", "emscripten", "pathfinding", "astar"],
+  "author": "",
+  "license": "MIT"
+}
